@@ -11,3 +11,5 @@ services:
     environment:
       - WORK_DIR=/data/albyhub
     stop_grace_period: 300s
+
+# Update: 2025-10-12
